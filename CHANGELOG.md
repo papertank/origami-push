@@ -3,6 +3,8 @@
 All notable changes will be documented in this file.
 
 ## Unreleased
+
+## 6.2.0 - 2026-12-07
 - Updated edamov/pushok constraint to ^0.19 (allows patched web-token/jwt-library 4.x).
 
 ## 6.1.0 - 2026-02-18
