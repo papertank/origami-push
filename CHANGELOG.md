@@ -3,6 +3,7 @@
 All notable changes will be documented in this file.
 
 ## Unreleased
+- Updated edamov/pushok constraint to ^0.19 (allows patched web-token/jwt-library 4.x).
 
 ## 6.1.0 - 2026-02-18
 - Updated origami/google-auth to 0.3.0 (for firebase/php-jwt ^7.0).
