@@ -14,7 +14,7 @@ composer require origami/push
 
 ## Requirements
 
-This package is designed to work with Laravel >= 6.
+This package is designed to work with Laravel >= 10.
 
 ## Configuration
 
@@ -43,7 +43,7 @@ PUSH_APNS_PRIVATE_KEY_SECRET=
 
 ### FCM
 
-Version 5 of this package uses the [FCM HTTP v1 API](https://firebase.google.com/docs/reference/fcm/rest/v1/projects.messages/send) and the [origami/google-auth](https://github.com/papertank/origami-google-auth) package to get oAuth tokens from service account credentials.
+Version 5+ of this package uses the [FCM HTTP v1 API](https://firebase.google.com/docs/reference/fcm/rest/v1/projects.messages/send) and the [origami/google-auth](https://github.com/papertank/origami-google-auth) package to get oAuth tokens from service account credentials.
 
 First set the project ID from your Firebase console:
 
@@ -174,6 +174,7 @@ app('Origami\Push\PushManager')
 ```
 
 ## Versions
+ - v6.* - Added Laravel 12.x compatibility. Removed support for Laravel < 10.x and PHP < 8.1.
  - v5.* - Version 5 is a breaking change that updates the config and drivers for fcm to use the new HTTP v1 API and service account credentials / oAuth.
  - v4.* - Version 4 is a breaking change that updates the config and drivers for apns and fcm.
  - v3.* - Version 3 bumps the Laravel support to include 6, 7 and 8 projects. Laravel 5.x dropped.
